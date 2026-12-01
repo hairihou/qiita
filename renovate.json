@@ -8,6 +8,5 @@
   "major": {
     "automerge": false
   },
-  "rebaseWhen": "conflicted",
   "schedule": ["on sunday and wednesday"]
 }
