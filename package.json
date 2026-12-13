@@ -9,12 +9,12 @@
   },
   "devDependencies": {
     "@qiita/qiita-cli": "^1.13.0",
-    "oxfmt": "^0.81.0"
+    "oxfmt": "^0.82.0"
   },
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "26.14.0",
+      "version": "26.15.0",
       "onFail": "download"
     }
   }
